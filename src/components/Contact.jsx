@@ -82,7 +82,7 @@ export default function Contact() {
       id="contact"
       tone="dark"
       title="Get in touch"
-      lead="Hiring for a graduate programme, internship or junior developer role? Send a message and it lands straight in my inbox."
+      lead="Hiring a full stack, front-end or back-end developer? Send a message and it lands straight in my inbox."
     >
       <div className="contact-grid">
         <div className="contact-info">

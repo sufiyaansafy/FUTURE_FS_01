@@ -19,7 +19,7 @@ export default function Projects() {
     <Section
       id="projects"
       title="Projects"
-      lead="Three builds for my Future Interns internship, plus work from my certifications and degree."
+      lead="Projects I built on my own, three live builds from my Future Interns internship, my final year capstone, and work from my certifications."
     >
       <div className="filters" role="group" aria-label="Filter projects">
         {categories.map((cat) => {
